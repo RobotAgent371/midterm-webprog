@@ -1,0 +1,92 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>My Profile - Lab 3</title> 
+    <link rel="stylesheet" href="styles.css"> 
+</head> 
+<body>
+    <nav class="navbar2">
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="estenilo_lab1.html">Laboratory Activity 1</a></li>
+            <li><a href="ESTENILO_lab2.html">Laboratory Activity 2</a></li>
+            <li><a href="ESTENILO_lab3.html"class="active">Laboratory Activity 3</a></li>
+        </ul>
+    </nav>
+
+    <header class="navbar"> 
+        <h2> 
+            <a href="#home">Home</a> 
+            <a href="#about">About Me</a> 
+        </h2>
+        <button id="themeBtn">Toggle Dark Mode</button>
+    </header> 
+ 
+    <hr> 
+
+    <section id="main-content"> 
+        <div class="left-column"> 
+            <div id="home" class="profile-section"> 
+                <img src="DSC_0003.JPG" alt="Profile Image" class="profile-img" id="profileImg"> 
+                <h2>John Christopher P. Estenilo</h2> 
+                <span class="job-title" id="jobTitle">Cybersecurity Specialist</span>
+                <button id="editJobBtn">Edit Job Title</button>
+            </div> 
+
+            <div class="contact-section"> 
+                <h3>Contact</h3> 
+                <p>Email: <a href="mailto:jcestenilo1@gmail.com">jcestenilo1@gmail.com</a></p> 
+                <p>Phone Number: 09282485346</p>
+                <div class="age-calculator">
+                    <h4>Age Calculator</h4>
+                    <input type="number" id="birthYear" placeholder="Enter birth year" min="1900" max="2025">
+                    <button id="calculateAge">Calculate Age</button>
+                    <p id="ageResult"></p>
+                </div>
+            </div>
+
+            <div class="skills-section" id="skillsSection"> 
+                <h3>Skills</h3> 
+                <button id="toggleSkillsBtn">Hide Skills</button>
+                <ul id="skillsList"> 
+                    <li>Coding</li> 
+                    <li>Patience</li> 
+                    <li>Active Listening</li> 
+                    <li>Observing</li> 
+                </ul> 
+            </div> 
+        </div> 
+
+        <div class="right-column"> 
+            <div id="about" class="about-section"> 
+                <h2>About Me</h2> 
+                <p>Reserved, but an active listener and will observe quietly around me. Can be a good and easily team player.</p> 
+            </div> 
+
+            <div class="message-form"> 
+                <form action="submit" method="post" id="contactForm"> 
+                    <p>Name:<br><input type="text" id="nameField" name="name"></p> 
+                    <p>Email:<br><input type="email" id="emailField" name="email"></p>
+
+                    <p>Message:<br>
+                        <textarea id="msgBox" maxlength="200" placeholder="Type your message here..."></textarea>
+                        <p>Characters left: <span id="counter">200</span></p>
+                    </p>
+                    <p><input type="submit" value="Send" onclick="return validateForm()"></p>
+                </form>
+            </div>
+        </div> 
+    </section> 
+
+    <hr> 
+
+    <footer>
+        <strong>WebProg - Web Programming 2025</strong><br>
+        <span id="dateDisplay"></span>
+    </footer>
+
+    <script src="script.js"></script>
+</body> 
+</html>
